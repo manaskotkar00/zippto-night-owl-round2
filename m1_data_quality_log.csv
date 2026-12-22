@@ -1,0 +1,7 @@
+issue,rows_affected,rows_remaining,fix
+Exact duplicate rows,1133,339116,Drop exact duplicates
+Duplicate order_id (partial),2569,336547,Keep first occurrence per order_id
+City spelling/casing/whitespace,101238,336547,Standardize to canonical city names
+Test orders (is_test),900,335647,Exclude test orders
+UTC timestamps (detected),100886,335647,Convert UTC -> Asia/Kolkata (IST)
+Delivered orders (after cleaning),18666,316981,Filter status == DELIVERED for Q1-Q12
